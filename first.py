@@ -1,1 +1,1 @@
-print("WIN");
+print("WIN")
